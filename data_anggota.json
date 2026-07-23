@@ -1,20 +1,4946 @@
 [
   {
-    "id": "1001",
-    "nama": "Ahmad Rizky",
-    "identitas": "XII IPA 1",
-    "kategori": "Siswa / Mahasiswa"
+    "id": "119760904",
+    "nama": "Suriya, S.Ag.,M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Kepala Madrasah"
   },
   {
-    "id": "1002",
-    "nama": "Siti Aminah, S.Pd.",
-    "identitas": "NIP. 198503212010012001",
-    "kategori": "Guru / Dosen"
+    "id": "119680301",
+    "nama": "Dewiana S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
   },
   {
-    "id": "1003",
-    "nama": "Budi Santoso",
-    "identitas": "21010123",
-    "kategori": "Siswa / Mahasiswa"
+    "id": "119790801",
+    "nama": "Sumarni, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119651123",
+    "nama": "Dra.Zuryani",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119690220",
+    "nama": "Fadly Rita S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119701231",
+    "nama": "Yuniar S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119741105",
+    "nama": "Maizatul Akmal, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119690712",
+    "nama": "Siscori Sriningsih Mulyati, S.T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119791110",
+    "nama": "Marlina, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119691223",
+    "nama": "Saudah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119760916",
+    "nama": "Fadhilah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119660512",
+    "nama": "Fauziah, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119750306",
+    "nama": "Fathimah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119711107",
+    "nama": "Nilawati, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Ahli Madya"
+  },
+  {
+    "id": "119660506",
+    "nama": "Bakat Rahyatin S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119750109",
+    "nama": "Wanti Deli, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119721222",
+    "nama": "Ahyani S.Sos",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119661115",
+    "nama": "Cut Isranur S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119701001",
+    "nama": "Yusrina S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119690329",
+    "nama": "Fadhli Cut Ahmad, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119720819",
+    "nama": "Misbahuddin, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119751104",
+    "nama": "Fitriana, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119741104",
+    "nama": "Nuraida, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Madya"
+  },
+  {
+    "id": "119740903",
+    "nama": "Nurul Fajri, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119720731",
+    "nama": "Cut Asmizar, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119691231",
+    "nama": "Cut Zahara, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119781005",
+    "nama": "Husnalita, SE",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119760402",
+    "nama": "Rita Marlin Harahap, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119810411",
+    "nama": "Delfiani, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119840406",
+    "nama": "Fadlullah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119730811",
+    "nama": "Hendri Sukaria Lubis, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119790531",
+    "nama": "Fuadi.T, S.Pd.I.,M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119800817",
+    "nama": "Agus Salem, S.Pd ",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119770722",
+    "nama": "Idayati, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Muda"
+  },
+  {
+    "id": "119880504",
+    "nama": "Eny Sahara, S.Pd.,M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119870810",
+    "nama": "Hermansyah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119910121",
+    "nama": "Subki Akbar, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119930712",
+    "nama": "Miranda, S.Sos",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119891223",
+    "nama": "Muhammad Yusuf, S.Pd.I.,M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119911013",
+    "nama": "Try Dony Pramana Putra, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119880811",
+    "nama": "Cut Sophia Zohra Moely, SH",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119920403",
+    "nama": "Fitria Winanda, S.Pd.,M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119940315",
+    "nama": "Laela Fitri, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119861113",
+    "nama": "Lia Meutia, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119940126",
+    "nama": "Nanda Masna, S.Pd, M.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119950808",
+    "nama": "Reza Maulana, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119890323",
+    "nama": "Yuslia Dewi, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119910412",
+    "nama": "Naila Amalia, S.Pd, M.Si",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Guru Pertama"
+  },
+  {
+    "id": "119650911",
+    "nama": "Evi Aflida, SE",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119790108",
+    "nama": "Rohaya, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119840428",
+    "nama": "Elli Yana, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119970816",
+    "nama": "Ulya Rahmi, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119830805",
+    "nama": "Niswati, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119840716",
+    "nama": "Fitri Andralusi, ST",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119850515",
+    "nama": "Idawati, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119941225",
+    "nama": "Khairul Afdhal, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119790712",
+    "nama": "Nurmala, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119820514",
+    "nama": "Masrizal, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119831026",
+    "nama": "Munawir, Lc",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119850614",
+    "nama": "Fitriyani, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119930812",
+    "nama": "Nurmiyati, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119951029",
+    "nama": "Emi Syahri, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119950810",
+    "nama": "Edwar Rizki, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119810301",
+    "nama": "Alfajri, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119940517",
+    "nama": "Rika Meilisa, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119830926",
+    "nama": "Zakiyah, S.T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119850502",
+    "nama": "Saifannur, S. Pd. I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119820720",
+    "nama": "Nanda Wati, SE",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119840720",
+    "nama": "Ratna Sari, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119810722",
+    "nama": "Marhanum, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119890626",
+    "nama": "Muhammad Fauzan, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119940624",
+    "nama": "Indah Pratiwi, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama"
+  },
+  {
+    "id": "119950429",
+    "nama": "Cut Irda Puspitasari, S.Sos.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf BK"
+  },
+  {
+    "id": "119990326",
+    "nama": "Cut Meurah Diza Zuchra, S,Psi",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf BK"
+  },
+  {
+    "id": "120001022",
+    "nama": "Nurul Azmi S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf TB"
+  },
+  {
+    "id": "120010411",
+    "nama": "Nadia Aprilla, S.Sos",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf BK"
+  },
+  {
+    "id": "119980508",
+    "nama": "Ainul Mardhiah, S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "NONE"
+  },
+  {
+    "id": "119700130",
+    "nama": "Fauzi, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Kepala TU"
+  },
+  {
+    "id": "119731103",
+    "nama": "Nur 'Asyiah, S.Ag",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Pegawai TU"
+  },
+  {
+    "id": "119800306",
+    "nama": "Nurhabsah S.Pd",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Pegawai TU"
+  },
+  {
+    "id": "119790303",
+    "nama": "Nuraida, SM",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Bendahara"
+  },
+  {
+    "id": "119810514",
+    "nama": "Murliani Misa",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Pegawai TU"
+  },
+  {
+    "id": "119720317",
+    "nama": "Rusli ",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Penjaga Sekolah"
+  },
+  {
+    "id": "119950302",
+    "nama": "Fitriana Rahimi, S.T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Ahli Pertama/Prakom"
+  },
+  {
+    "id": "119841205",
+    "nama": "Rahmatillah, ST",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Penata Layanan Operasional"
+  },
+  {
+    "id": "119920701",
+    "nama": "Jasmadi, S.Sosio",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Penata Layanan Operasional"
+  },
+  {
+    "id": "119920710",
+    "nama": "Dedi Satria, SST",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Penata Layanan Operasional"
+  },
+  {
+    "id": "119931206",
+    "nama": "Cut Dinda Sari, SE",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Penata Layanan Operasional"
+  },
+  {
+    "id": "119811106",
+    "nama": "Nurmalawati, S.A.P",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Petugas Kebersihan"
+  },
+  {
+    "id": "119960305",
+    "nama": "Fitriani, S. Hum",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Petugas Pustaka"
+  },
+  {
+    "id": "119970426",
+    "nama": "Dinda Fathira, S.T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Pegawai Lab"
+  },
+  {
+    "id": "119930522",
+    "nama": "Mardhiatul Qisthy, S.Pd.I",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Petugas Pustaka"
+  },
+  {
+    "id": "119981116",
+    "nama": "Ayi Maulizar, S.Kom",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Pegawai Lab Komputer"
+  },
+  {
+    "id": "120010124",
+    "nama": "Subhan Janura, S.T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf Perpustakaan"
+  },
+  {
+    "id": "120000818",
+    "nama": "Muhammad Zikra, S. Tr. T",
+    "identitas": "Kartu Pegawai",
+    "kategori": "Staf Humas"
+  },
+  {
+    "id": "260007",
+    "nama": "Aiko Putri Naviant",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260012",
+    "nama": "Alfina Zuhra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260019",
+    "nama": "Alya Jazilah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260027",
+    "nama": "Assyabiya Ufaira Syakira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260032",
+    "nama": "Az-Zahra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260034",
+    "nama": "Azzara Desita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260038",
+    "nama": "Cut Dila Tsurayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260042",
+    "nama": "Cut Syifa Zaskia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260044",
+    "nama": "Cut Zahra Filzah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260050",
+    "nama": "Diya Delisha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260057",
+    "nama": "Faleyseea Ayumi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260062",
+    "nama": "Fathin Ulfia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260068",
+    "nama": "Fitria Putroe Atifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260079",
+    "nama": "Irdina Ilmuna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260086",
+    "nama": "Keysha Nabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260091",
+    "nama": "Laina Azkia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260094",
+    "nama": "Maysarah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260151",
+    "nama": "Muthmainnah Daud",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260157",
+    "nama": "Nadriana Afifah Aftah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260162",
+    "nama": "Naisya Syafiya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260167",
+    "nama": "Nala Asyrafa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260176",
+    "nama": "Neva Aqila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260179",
+    "nama": "Niswatur Azkia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260188",
+    "nama": "Putroe Balqis Irva",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260200",
+    "nama": "Sachiella Aleesha Fata",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260204",
+    "nama": "Salsabila Asyafa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260213",
+    "nama": "Shahana Zahia Zirfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260219",
+    "nama": "Siti Razekina Balqis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260230",
+    "nama": "Syazana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260235",
+    "nama": "Talita Falia Anindytha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260254",
+    "nama": "Zahira Syifa Ariza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-1"
+  },
+  {
+    "id": "260005",
+    "nama": "Ahmad Al Fatih",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260006",
+    "nama": "Ahmad Al-Muntazar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260011",
+    "nama": "Alfatah Dwi Ramadhana Dalimunthe",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260035",
+    "nama": "Azziyan Adhitya El Mushaddiq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260052",
+    "nama": "Fahrul Rizami",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260067",
+    "nama": "Fitrah Arrayyan Ritonga",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260070",
+    "nama": "Ghazy Fathan Rafisqy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260073",
+    "nama": "Hafizi Azzury",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260097",
+    "nama": "Muhammad Adam Al-Fathir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260098",
+    "nama": "Muhammad Afdhalul Rizki",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260102",
+    "nama": "Muhammad Amsyar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260105",
+    "nama": "Muhammad Aufa S",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260108",
+    "nama": "Muhammad Bima Wiranto",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260110",
+    "nama": "Muhammad Denish Danial",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260112",
+    "nama": "Muhammad Faiz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260113",
+    "nama": "Muhammad Fatan Alghifari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260114",
+    "nama": "Muhammad Fathan Defami",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260116",
+    "nama": "Muhammad Fathir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260127",
+    "nama": "Muhammad Irham Syauqin",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260129",
+    "nama": "Muhammad Kemal Fatih",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260133",
+    "nama": "Muhammad Nafiz Satria",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260134",
+    "nama": "Muhammad Nuril Al-Fatih",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260137",
+    "nama": "Muhammad Raffa Aisy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260152",
+    "nama": "Nabiel Al Qhifari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260192",
+    "nama": "Raffa Alfahrisy Ramadhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260215",
+    "nama": "Shidqi Garibaldi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260222",
+    "nama": "Syabil Fhonna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260229",
+    "nama": "Syarif Syabi Sa'Ad",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260239",
+    "nama": "Teuku Afif Naizar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260240",
+    "nama": "Teuku Ahmad Fikri Aqwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260245",
+    "nama": "Teuku Nailuwatal Al-Khair",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260260",
+    "nama": "Ziyadullah Ramadhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-2"
+  },
+  {
+    "id": "260008",
+    "nama": "Aisya Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260013",
+    "nama": "Alia Farzana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260020",
+    "nama": "Alyatul Faizah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260023",
+    "nama": "Amirah Shahia Rifshi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260028",
+    "nama": "Asyifa Hilmina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260033",
+    "nama": "Azzahratul Yasmin",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260036",
+    "nama": "Chacha Zakia Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260040",
+    "nama": "Cut Naila Askia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260043",
+    "nama": "Cut Talita Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260049",
+    "nama": "Dinda Al Azkia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260053",
+    "nama": "Fairuz Zaharana Rania",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260060",
+    "nama": "Fasya Humairah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260064",
+    "nama": "Fayra Qanita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260072",
+    "nama": "Hafiza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260082",
+    "nama": "Kaisya Ayunda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260087",
+    "nama": "Khansa Azana Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260093",
+    "nama": "Malya Adzkiya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260095",
+    "nama": "Mazaya Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260156",
+    "nama": "Nadiyatul Husna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260161",
+    "nama": "Nailal Rahma",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260166",
+    "nama": "Najma Farzana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260168",
+    "nama": "Nasyila Atil Furry",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260177",
+    "nama": "Nikita Alzena Azalea",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260186",
+    "nama": "Pocut Miza Romita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260190",
+    "nama": "Qurrata A'yun",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260201",
+    "nama": "Safitriani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260206",
+    "nama": "Salsabila Nasyafatiha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260216",
+    "nama": "Shufiatun Auba",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260228",
+    "nama": "Syakira Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260231",
+    "nama": "Syifa Amira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260236",
+    "nama": "Tari Qirani Balqias",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260256",
+    "nama": "Zaskia Asra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-3"
+  },
+  {
+    "id": "260004",
+    "nama": "Afra Athifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260016",
+    "nama": "Alifya Dinika",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260022",
+    "nama": "Amelya Shuliha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260026",
+    "nama": "Arinil Haq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260031",
+    "nama": "Azra Zayyana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260041",
+    "nama": "Cut Raisa Nabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260048",
+    "nama": "Dinda Afdalia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260058",
+    "nama": "Fanny Sabrina Atmalyta",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260065",
+    "nama": "Fayza Kulla Azmina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260066",
+    "nama": "Filzah Raqilla Desri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260075",
+    "nama": "Hayfa Qurratul Aini",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260080",
+    "nama": "Izzatuz Zahrina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260084",
+    "nama": "Kasta Kulya Baina Leha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260089",
+    "nama": "Khanza Aqila Canden",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260150",
+    "nama": "Munadiatul Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260155",
+    "nama": "Nadiatul Firda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260160",
+    "nama": "Naila Maisarah Riska",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260163",
+    "nama": "Naiva Aisha Almira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260169",
+    "nama": "Nauratul Naifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260172",
+    "nama": "Nazila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260175",
+    "nama": "Nazira Humayrah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260181",
+    "nama": "Nora Safitri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260184",
+    "nama": "Nuril Fatia Aprilia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260189",
+    "nama": "Putty Andini Gadisha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260196",
+    "nama": "Raysa Aziza Ifdar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260202",
+    "nama": "Sakinah Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260208",
+    "nama": "Salwa Bramandita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260211",
+    "nama": "Saskia Amanda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260217",
+    "nama": "Siti Qanita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260223",
+    "nama": "Syafika Mawatdah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260226",
+    "nama": "Syakira Keysha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260233",
+    "nama": "Syifaur Rahmah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260248",
+    "nama": "Ulfa Amara",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260252",
+    "nama": "Verda Fazila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-4"
+  },
+  {
+    "id": "260003",
+    "nama": "Afifa Fittya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260015",
+    "nama": "Aliffia Zahwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260021",
+    "nama": "Amelia putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260025",
+    "nama": "Annisa Nageya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260030",
+    "nama": "Azqya Ghumaisya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260039",
+    "nama": "Cut Humairaq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260047",
+    "nama": "Dian Santia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260056",
+    "nama": "Fakratul Nisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260063",
+    "nama": "Fatia Annora",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260071",
+    "nama": "Ghina Tunhaq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260078",
+    "nama": "Inong Indira Mihel",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260083",
+    "nama": "Kartika Tri Adilah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260088",
+    "nama": "Khanza Alvia Barara",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260092",
+    "nama": "Lathifa Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260154",
+    "nama": "Nadhia Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260159",
+    "nama": "Nafisa Humayra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260165",
+    "nama": "Najla Raisah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260171",
+    "nama": "Nayla Rizky",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260174",
+    "nama": "Nazira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260180",
+    "nama": "Noor Syahira Binti Zulkarnain",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260183",
+    "nama": "Nur Umairah Syahmina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260187",
+    "nama": "Putri Maisya Lhutan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260195",
+    "nama": "Raisya Nazifa Aqila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260198",
+    "nama": "Reisya Azrim",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260207",
+    "nama": "Salsabilla Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260210",
+    "nama": "Samra Shania",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260214",
+    "nama": "Shakira Althafunnisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260220",
+    "nama": "Suci Anisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260225",
+    "nama": "Syaila Rifka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260232",
+    "nama": "Syifa Salsalbila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260237",
+    "nama": "Tasyani Ichlashia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260251",
+    "nama": "Uwtiya Ajra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260257",
+    "nama": "Zaynaa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260258",
+    "nama": "Zhafira Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-5"
+  },
+  {
+    "id": "260002",
+    "nama": "Adelya Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260014",
+    "nama": "Alia Tsurayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260018",
+    "nama": "Alya Aziza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260024",
+    "nama": "Anisa Syara Fina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260029",
+    "nama": "Atiqa Shalehah Siregar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260037",
+    "nama": "Chessa Atta Syahna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260046",
+    "nama": "Dhiyaul Hanien Arradhi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260054",
+    "nama": "Fajriati Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260059",
+    "nama": "Farisa Ghassany",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260069",
+    "nama": "Geisha Alya Nabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260076",
+    "nama": "Husnur Rafiqa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260081",
+    "nama": "Julhaida Saskia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260085",
+    "nama": "Kayla Azzahra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260090",
+    "nama": "Kirana Funnysha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260153",
+    "nama": "Nada Mauliza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260158",
+    "nama": "Nafis Najwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260164",
+    "nama": "Najla Kamila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260170",
+    "nama": "Nayla Adzkiya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260173",
+    "nama": "Nazila Khaira Gunawan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260178",
+    "nama": "Nishra Anasika",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260182",
+    "nama": "Nur Iklima",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260185",
+    "nama": "Nurusyifa Shaqueena",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260194",
+    "nama": "Raisha Almadira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260197",
+    "nama": "Raysa Fachira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260205",
+    "nama": "Salsabila Hardy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260209",
+    "nama": "Salwa Inara",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260212",
+    "nama": "Savira Humairah Safitri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260218",
+    "nama": "Siti Rauzatun Syakira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260224",
+    "nama": "Syahira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260227",
+    "nama": "Syakira Munayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260234",
+    "nama": "Syifaur Rahmi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260249",
+    "nama": "Ulfatun Najmi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260255",
+    "nama": "Zahratul Masykurah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260259",
+    "nama": "Zhafirah Zulfa Budiman",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-6"
+  },
+  {
+    "id": "260001",
+    "nama": "Abiyu Ghaisan Shabir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260010",
+    "nama": "Al Nazeel",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260017",
+    "nama": "Althaf Shaadiqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260051",
+    "nama": "Fadzil Riski Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260061",
+    "nama": "Fathian Hamizan Arsa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260077",
+    "nama": "Imam Syauqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260096",
+    "nama": "Mirza Mukhtar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260100",
+    "nama": "Muhammad Alfathir Hubaib",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260101",
+    "nama": "Muhammad Amsyar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260104",
+    "nama": "Muhammad Arifil Asrar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260107",
+    "nama": "Muhammad Balqis Al Zibral",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260111",
+    "nama": "Muhammad Dhanis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260117",
+    "nama": "Muhammad Fauzan Azizi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260119",
+    "nama": "Muhammad Habil Azia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260121",
+    "nama": "Muhammad Hafidh Ar-Ratibi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260123",
+    "nama": "Muhammad Hanif",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260125",
+    "nama": "Muhammad Ihsan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260128",
+    "nama": "Muhammad Kaisan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260135",
+    "nama": "Muhammad Rafa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260138",
+    "nama": "Muhammad Rafi Prasetyo",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260139",
+    "nama": "Muhammad Rayyan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260143",
+    "nama": "Muhammad Rizky Maulana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260145",
+    "nama": "Muhammad Saajid Syafiq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260147",
+    "nama": "Muhammad Syahyadi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260149",
+    "nama": "Muhammad Zikri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260193",
+    "nama": "Raihan Muzakki",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260221",
+    "nama": "Sultan Asyraf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260241",
+    "nama": "Teuku Arfa Iskandar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260243",
+    "nama": "Teuku Muhammad Rizcy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-7"
+  },
+  {
+    "id": "260009",
+    "nama": "Akral Khadafi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260045",
+    "nama": "Daffa Tsaqif Hermawan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260055",
+    "nama": "Fakhmi Shiddiq Al Jailani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260074",
+    "nama": "Hariri Aldi Masqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260099",
+    "nama": "Muhammad Al Faaiz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260103",
+    "nama": "Muhammad Aqil Al-Hafiz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260106",
+    "nama": "Muhammad Azzahidi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260109",
+    "nama": "Muhammad Dava",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260115",
+    "nama": "Muhammad Fathand Alghifary",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260118",
+    "nama": "Muhammad Fiqran Dany",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260120",
+    "nama": "Muhammad Hafidh Abrar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260122",
+    "nama": "Muhammad Hafizh Hidayat",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260124",
+    "nama": "Muhammad Havidil Kautsar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260126",
+    "nama": "Muhammad Ikram Maulana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260130",
+    "nama": "Muhammad Khalid",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260131",
+    "nama": "Muhammad Lexa Ariandra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260132",
+    "nama": "Muhammad Mibras Arkan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260136",
+    "nama": "Muhammad Rafa Prasetyo",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260140",
+    "nama": "Muhammad Rifa Prasetyo",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260141",
+    "nama": "Muhammad Rizki",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260142",
+    "nama": "Muhammad Rizky",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260144",
+    "nama": "Muhammad Rizky Ramadhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260146",
+    "nama": "Muhammad Siddiq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260148",
+    "nama": "Muhammad Yuda Derin",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260191",
+    "nama": "Rafa Langit Ramadhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260199",
+    "nama": "Rifat Fata",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260203",
+    "nama": "Salman Alfarisy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260238",
+    "nama": "Teuku Abdul Karim",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260242",
+    "nama": "Teuku Dzaki Arif Mubarak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260244",
+    "nama": "Teuku Muhammad Zikri Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260246",
+    "nama": "Teuku Rushan Fekran",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260247",
+    "nama": "Teuku Zaki Alghifari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260250",
+    "nama": "Ullyl Abshar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "260253",
+    "nama": "Yazid Hersa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "X-8"
+  },
+  {
+    "id": "250007",
+    "nama": "Alya Suci Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250011",
+    "nama": "Annisa Qathrunnada",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250016",
+    "nama": "Arinil Haq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250019",
+    "nama": "Athira Azka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250025",
+    "nama": "Balqis Olivia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250026",
+    "nama": "Cut Aura Kasyatullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250028",
+    "nama": "Cut Khalila Gadi Sava",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250031",
+    "nama": "Cut Saskia Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250036",
+    "nama": "Fanny Haura Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250047",
+    "nama": "Ghina Tsamara Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250050",
+    "nama": "Hasya Qaisara",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250060",
+    "nama": "Khairunisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250063",
+    "nama": "Khayyara Alima Delfi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250065",
+    "nama": "Lutfya Qanita Henzu",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250071",
+    "nama": "Miftahul Jannah Ramdhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250118",
+    "nama": "Nadya Shafwah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250120",
+    "nama": "Nailatul Muna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250123",
+    "nama": "Najwa Hafizhah Barus",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250129",
+    "nama": "Nazifa Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250145",
+    "nama": "Qonita Aqila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250154",
+    "nama": "Raisya Ulfatunnisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250157",
+    "nama": "Rania Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250161",
+    "nama": "Raveyfa Nabil",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250168",
+    "nama": "Rizqia Naira Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250178",
+    "nama": "Shatara Callysta Mezal",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250181",
+    "nama": "Siti Syifa Fernanda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250188",
+    "nama": "Syaqila Raudhatul Adhifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250201",
+    "nama": "Ulfah Moezazura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250202",
+    "nama": "Ulil Hasanati Fitri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250208",
+    "nama": "Yuflita Azzuhra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250214",
+    "nama": "Zata Amelia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250216",
+    "nama": "Zialifa Caroline Pakpahan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-1"
+  },
+  {
+    "id": "250003",
+    "nama": "Ahmad Afif",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250009",
+    "nama": "Amar Al Farisy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250017",
+    "nama": "Arvy Malik Bawazier",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250024",
+    "nama": "Badi Uzzaman",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250032",
+    "nama": "Daffa Andrian",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250037",
+    "nama": "Faqih Aulia Aceh",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250042",
+    "nama": "Fatta Maliq Ibrahim",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250057",
+    "nama": "Khairi Azzam",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250066",
+    "nama": "Luthfi Habibi Yusuf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250067",
+    "nama": "Luthfi Rahmatullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250080",
+    "nama": "Muhammad Anis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250084",
+    "nama": "Muhammad Daffa Iftikar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250085",
+    "nama": "Muhammad Danish Jibril",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250086",
+    "nama": "Muhammad Dzaqy Azka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250087",
+    "nama": "Muhammad Faith Assakhi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250091",
+    "nama": "Muhammad Fayyadh Asywaqy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250093",
+    "nama": "Muhammad Humam Alfiras",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250098",
+    "nama": "Muhammad Raihan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250101",
+    "nama": "Muhammad Rayyan Al-Hafeezy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250103",
+    "nama": "Muhammad Rizki Raihan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250104",
+    "nama": "Muhammad Sarhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250108",
+    "nama": "Muhammad Syafieq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250110",
+    "nama": "Muhammad Ulil Amri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250125",
+    "nama": "Nanta Setia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250139",
+    "nama": "Nufail Annafis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250147",
+    "nama": "Rafi Asyraf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250184",
+    "nama": "Sulthan Fawwaz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250196",
+    "nama": "Teuku Asyraf Muntadhar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250205",
+    "nama": "Wan Mutha Bayhaqiy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250213",
+    "nama": "Zani Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250239",
+    "nama": "Ahmad Zaky",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250246",
+    "nama": "Qushay Raja Dwana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-2"
+  },
+  {
+    "id": "250001",
+    "nama": "Aatina Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250245",
+    "nama": "Elsa Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250035",
+    "nama": "Faizah Izzati",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250054",
+    "nama": "Isyraf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250064",
+    "nama": "Liyana Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250116",
+    "nama": "Nabila Tarina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250122",
+    "nama": "Najwa Azhura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250130",
+    "nama": "Nazira Safika",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250136",
+    "nama": "Nidya Ulya Fadilla",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250140",
+    "nama": "Nuril Azkia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250152",
+    "nama": "Raissya Alifya Najib",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250158",
+    "nama": "Raozatul Mona",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250162",
+    "nama": "Raysa Thahira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250163",
+    "nama": "Reihan Amelia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250166",
+    "nama": "Riyazhaatus Syifak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250180",
+    "nama": "Shifa Zara Azkya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250182",
+    "nama": "Suci Azila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250185",
+    "nama": "Syakila Nadiva",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250190",
+    "nama": "Syifa Azzuhra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250191",
+    "nama": "Syifa Nabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250193",
+    "nama": "Syifaul Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250194",
+    "nama": "Tasya Asyura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250199",
+    "nama": "Tjut Manna Muhayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250217",
+    "nama": "Ziya Ulkha Syafmi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-3"
+  },
+  {
+    "id": "250241",
+    "nama": "Alifatunnisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250012",
+    "nama": "Aqila Raifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250243",
+    "nama": "Asyifa Salfira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250023",
+    "nama": "Az-Zukhruf Achee",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250034",
+    "nama": "Fairuz Qalbu Yunita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250056",
+    "nama": "Jihan Jauza Hulwah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250070",
+    "nama": "Mahfuzhah Najla",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250073",
+    "nama": "Muchsanati",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250126",
+    "nama": "Nasyua Sabrina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250128",
+    "nama": "Nazatul Faresya Qaisara",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250131",
+    "nama": "Nazla Althafunnisak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250132",
+    "nama": "Neila Indria Zulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250134",
+    "nama": "Neisya Almaghvira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250135",
+    "nama": "Nekeysha Farah Afia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250149",
+    "nama": "Rafika Azura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250153",
+    "nama": "Raisya Oktavia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250165",
+    "nama": "Rieza Mutia Ridwan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250170",
+    "nama": "Rousa Nuzaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250176",
+    "nama": "Sarah Maghfirah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250186",
+    "nama": "Syakira Alzena",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250189",
+    "nama": "Syaza Al Mutri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250200",
+    "nama": "Tyesya Rezyca Harumna Jeumpa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250203",
+    "nama": "Vika Ruziella",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250209",
+    "nama": "Yussi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250211",
+    "nama": "Zakia Fikra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250255",
+    "nama": "Zelya Nasya Phona",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-4"
+  },
+  {
+    "id": "250006",
+    "nama": "Aliifa Naqeisya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250008",
+    "nama": "Alyaa Nafisah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250014",
+    "nama": "Aqilla Nurfadya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250015",
+    "nama": "Arifa Amanda Sari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250229",
+    "nama": "Ataya Haura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250020",
+    "nama": "Ayra Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250022",
+    "nama": "Azkia Munisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250030",
+    "nama": "Cut Nazhifa Alfarah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250033",
+    "nama": "Fahira Hummami",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250039",
+    "nama": "Fasya Nadhira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250043",
+    "nama": "Fitrayathul Munawarah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250048",
+    "nama": "Hafifa Syahira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250059",
+    "nama": "Khairun Nisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250115",
+    "nama": "Mutia Salma",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250119",
+    "nama": "Naila Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250121",
+    "nama": "Naisa Putri Zakiah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250127",
+    "nama": "Nayla Saidatun Nafisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250164",
+    "nama": "Reisya Asyifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250171",
+    "nama": "Safatul Azira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250174",
+    "nama": "Salwa Syahira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250177",
+    "nama": "Shasabila Putri Andriani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250192",
+    "nama": "Syifa Unzur",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250204",
+    "nama": "Vio Anja Artika",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250212",
+    "nama": "Zalfa Naqiyyah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-5"
+  },
+  {
+    "id": "250013",
+    "nama": "Aqilla Nazwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250018",
+    "nama": "Asmaul Husna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250021",
+    "nama": "Azikia Kamila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250029",
+    "nama": "Cut Khansa Athaya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250254",
+    "nama": "Erfa Mahira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250041",
+    "nama": "Fatimah Azzahra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250044",
+    "nama": "Fitria Umaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250045",
+    "nama": "Gebrina Rizky Farhana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250051",
+    "nama": "Hasyifa Nabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250053",
+    "nama": "Ina Ulhaya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250055",
+    "nama": "Jeehan Kalila Ihwanto",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250062",
+    "nama": "Khanza Devina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250117",
+    "nama": "Nadira Shafiqah Nayla Br Tarigan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250124",
+    "nama": "Nanda Maulina Hanif",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250133",
+    "nama": "Neila Maufad",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250141",
+    "nama": "Nurul Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250142",
+    "nama": "Nurul Rizkina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250160",
+    "nama": "Rasti Nazila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250167",
+    "nama": "Rizkina Nouriel Naqis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250169",
+    "nama": "Rohan Kubra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250179",
+    "nama": "Shifa Rihhadatul Aisy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250187",
+    "nama": "Syakira Munayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250206",
+    "nama": "Wulan Anindya Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-6"
+  },
+  {
+    "id": "250004",
+    "nama": "Alfi Khairii",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250005",
+    "nama": "Alfian Pradita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250038",
+    "nama": "Farhan Zul Fitrah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250040",
+    "nama": "Fathir Muhammad",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250234",
+    "nama": "Hadwan Al Fatih",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250049",
+    "nama": "Haikal Najril Irham",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250061",
+    "nama": "Khalish Tsaqib",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250072",
+    "nama": "Muammar Zickry",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250074",
+    "nama": "Muhammad Adiansyah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250078",
+    "nama": "Muhammad Al Fatih",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250079",
+    "nama": "Muhammad Ameer Haqeem",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250083",
+    "nama": "Muhammad Dafa Al Hafiz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250088",
+    "nama": "Muhammad Faiz Mubarak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250230",
+    "nama": "Muhammad Hafiz Arrayan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250092",
+    "nama": "Muhammad Hanan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250219",
+    "nama": "Muhammad Hizqil Saputra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250096",
+    "nama": "Muhammad Nur Alief",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250240",
+    "nama": "Muhammad Raafiq Al-Askar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250100",
+    "nama": "Muhammad Rasya Brian",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250107",
+    "nama": "Muhammad Sulthan Al Rahhel",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250112",
+    "nama": "Muhammad Zayyan Althaaf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250113",
+    "nama": "Muhammad Zuhir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250114",
+    "nama": "Munadi Ihsan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250138",
+    "nama": "Noval Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250144",
+    "nama": "Qadril Mubarrak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250151",
+    "nama": "Raif Anaqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250159",
+    "nama": "Rasthul Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250173",
+    "nama": "Salman Al Farisi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250175",
+    "nama": "Sanjaya Pradana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250183",
+    "nama": "Sultan Ashimi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250195",
+    "nama": "Teuku Afdallul Ihkram",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250207",
+    "nama": "Xavi Qahhar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250238",
+    "nama": "Zayyad Al-Khalid",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250218",
+    "nama": "Zumarullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-7"
+  },
+  {
+    "id": "250233",
+    "nama": "Faris Achmad Ghailan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250253",
+    "nama": "Filhamd Almubarak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250046",
+    "nama": "Ghaisani Asraf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250052",
+    "nama": "Ilham Hidayatullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250058",
+    "nama": "Khairul Nizam",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250242",
+    "nama": "Lutfi Al-Kabir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250076",
+    "nama": "Muhammad Al Asy'ari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250077",
+    "nama": "Muhammad Al Farisi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250081",
+    "nama": "Muhammad Aqil Fawwaz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250082",
+    "nama": "Muhammad Arridha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250089",
+    "nama": "Muhammad Fasya Salam",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250090",
+    "nama": "Muhammad Fayyadh Althaf",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250094",
+    "nama": "Muhammad Khalis Muda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250228",
+    "nama": "Muhammad Oezil Ananta",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250097",
+    "nama": "Muhammad Rafi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250099",
+    "nama": "Muhammad Raisul Gussri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250102",
+    "nama": "Muhammad Riski Rizaldi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250068",
+    "nama": "Muhammad Rizky Adha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250069",
+    "nama": "Muhammad Rizqi Pratama",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250106",
+    "nama": "Muhammad Sulthan Afif",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250109",
+    "nama": "Muhammad Sybran Fuadi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250111",
+    "nama": "Muhammad Yasya Aldiansyah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250137",
+    "nama": "Nizad Al Faizi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250143",
+    "nama": "Priya Juniwan Irsandy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250231",
+    "nama": "Raditya Hibatullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250146",
+    "nama": "Rafha Azuhri Rizqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250148",
+    "nama": "Rafif Pribadi Bunda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250225",
+    "nama": "Rafqa Alfarisyi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250155",
+    "nama": "Raja Aulia Ichsan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250172",
+    "nama": "Said Raysal Azzani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250197",
+    "nama": "Teuku Fathur Rieza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250198",
+    "nama": "Teuku Hafis Fahlevi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "250215",
+    "nama": "Zayyan Ar-Rahman",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XI-8"
+  },
+  {
+    "id": "240009",
+    "nama": "Alfiana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240012",
+    "nama": "Aliyah Annisa Karlina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240023",
+    "nama": "Aqilla Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240030",
+    "nama": "Asyura Auva",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240038",
+    "nama": "Azkia Qumaisya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240039",
+    "nama": "Azyan Najla",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240048",
+    "nama": "Cut Ulvia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240061",
+    "nama": "Fildzah Hasya An Nura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240066",
+    "nama": "Haifa Azrayni",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240079",
+    "nama": "Kanza Zamharira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240081",
+    "nama": "Khairatul Ummah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240083",
+    "nama": "Khairunnisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240086",
+    "nama": "Khansa Syakira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240087",
+    "nama": "Khanza Nailaturrahma",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240091",
+    "nama": "Mauliza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240092",
+    "nama": "Moza Syahla Ifdar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240139",
+    "nama": "Nadiatus Safira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240140",
+    "nama": "Nahrisya Kirana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240141",
+    "nama": "Naila Amalia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240147",
+    "nama": "Nazira Ul Haq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240150",
+    "nama": "Novita Mutia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240232",
+    "nama": "Nyak Allifa Mehran",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240164",
+    "nama": "Raikha Sabiqah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240174",
+    "nama": "Rizka Wisyah Yumna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240179",
+    "nama": "Salsabilla Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240182",
+    "nama": "Salwa Zahra Marsyila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240186",
+    "nama": "Shifa Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240194",
+    "nama": "Syarifah Ghaida Tsurayya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240195",
+    "nama": "Syarifah Nabila Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240197",
+    "nama": "Syifa Azzuhra",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240209",
+    "nama": "Vycia Izzati",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240218",
+    "nama": "Zalfa Haura Nadhifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-1"
+  },
+  {
+    "id": "240004",
+    "nama": "Ahmad Fayyadh Saleh",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240010",
+    "nama": "Alive Viski",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240025",
+    "nama": "Ardho Alghifari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240028",
+    "nama": "Asyraf Alim Ziyad",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240053",
+    "nama": "Faiz Al-Maizi Aryun",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240055",
+    "nama": "Faqih Ataullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240093",
+    "nama": "Muhammad Afdalul Haq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240094",
+    "nama": "Muhammad Afgan Meuza Nasution",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240099",
+    "nama": "Muhammad Arij Muharram",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240100",
+    "nama": "Muhammad Arrazzaq Azzumar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240107",
+    "nama": "Muhammad Faizullah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240227",
+    "nama": "Muhammad Faizzul Aqsha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240110",
+    "nama": "Muhammad Fariz Ramadhan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240111",
+    "nama": "Muhammad Fauzan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240112",
+    "nama": "Muhammad Fawwazz Hasysa Nurdinah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240124",
+    "nama": "Muhammad Rafi Al Khairi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240125",
+    "nama": "Muhammad Rafi Bunaiya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240127",
+    "nama": "Muhammad Ramadhan Mubarak",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240129",
+    "nama": "Muhammad Rayhan Ardiansyah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240134",
+    "nama": "Muhammad Zaid Saifannur",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240170",
+    "nama": "Reyhan Fahry",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240173",
+    "nama": "Rivad Alkindi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240202",
+    "nama": "Teuku Muhammad Hadziq Rasyad",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240219",
+    "nama": "Zhafif Irawan Al-Qadri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240256",
+    "nama": "Alifie Zulfadhi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240264",
+    "nama": "Amjadul Arwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "250224",
+    "nama": "Muhammad Khaliq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "250232",
+    "nama": "Muhammad Luthfi Aziz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "250221",
+    "nama": "Muhammad Rafa Assyathir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "250237",
+    "nama": "Muhammad Balyand Noer",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240120",
+    "nama": "Muhammad Irhas Al - Hafizh",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "250247",
+    "nama": "Ahmad Chalis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-2"
+  },
+  {
+    "id": "240019",
+    "nama": "Annisa Aza Ariza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240021",
+    "nama": "Annisa Uzzakiah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240031",
+    "nama": "Attaya Rifka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240034",
+    "nama": "Ayra Fayumi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240040",
+    "nama": "Bunaiya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240041",
+    "nama": "Cut Bebbie Sophia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240045",
+    "nama": "Cut Shaifa Viani Azumi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240050",
+    "nama": "Dina Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240051",
+    "nama": "Fairuza Rupawan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240063",
+    "nama": "Ghumaisya Nazlya Asyqar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240074",
+    "nama": "Intan Maulida",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240082",
+    "nama": "Khairia Ulfida",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240084",
+    "nama": "Khairunnisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240153",
+    "nama": "Nurul Aqilah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240154",
+    "nama": "Nurul Fajira Mauliza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240162",
+    "nama": "Qarina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240233",
+    "nama": "Raikah Zakiah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240166",
+    "nama": "Rara Zahwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240177",
+    "nama": "Sakinah Yumna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240178",
+    "nama": "Salsabila Al-Naka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240180",
+    "nama": "Salwa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240234",
+    "nama": "Sarah Azkiani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240199",
+    "nama": "Syifa Syauqiah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240210",
+    "nama": "Wulan Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240211",
+    "nama": "Yasmin Gilda Rahmalia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240236",
+    "nama": "Zakia Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "250220",
+    "nama": "Dhia Liya Zafirah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-3"
+  },
+  {
+    "id": "240005",
+    "nama": "Aisya Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240011",
+    "nama": "Aliya Qisya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240022",
+    "nama": "Anzila Safira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240036",
+    "nama": "Ayu Zahra Fhonna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240037",
+    "nama": "Azkia Mauliza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240043",
+    "nama": "Cut Putri Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240046",
+    "nama": "Cut Shazia Mehlika",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240067",
+    "nama": "Hanifa Syahira Okha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240137",
+    "nama": "Nada Asyifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240143",
+    "nama": "Nasyla Umaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240145",
+    "nama": "Nayla",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240152",
+    "nama": "Nurlaili Jannah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240155",
+    "nama": "Nurul Miska",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240157",
+    "nama": "Pocut Aola Akifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240160",
+    "nama": "Putri Balqis Azkia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240172",
+    "nama": "Riskiya Ulfa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240184",
+    "nama": "Sarah Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240187",
+    "nama": "Sifana Aqisya Assaif",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240255",
+    "nama": "Siti Fathinah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240188",
+    "nama": "Siti Khadijah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240196",
+    "nama": "Syaza Firdausi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240198",
+    "nama": "Syifa Haniza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240201",
+    "nama": "Taskiya Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240212",
+    "nama": "Yesy Luthvi Syaricka",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240260",
+    "nama": "Zalfa Zahiya Diza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "250222",
+    "nama": "Haura Nazhifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "250257",
+    "nama": "Nayyara Syafianisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "250258",
+    "nama": "Siti Silvia Rahman",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "250252",
+    "nama": "Nada Alifah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-4"
+  },
+  {
+    "id": "240013",
+    "nama": "Alya Syakira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240017",
+    "nama": "Anisah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240018",
+    "nama": "Aniswatul Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240020",
+    "nama": "Annisa Humaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240032",
+    "nama": "Aulia Cahaya Putri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240035",
+    "nama": "Ayu Marziah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240042",
+    "nama": "Cut Hawatun Khaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240044",
+    "nama": "Cut Safira Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240250",
+    "nama": "Dzakirah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240056",
+    "nama": "Farah Auliana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240058",
+    "nama": "Farisa Naurah Fahlevi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240225",
+    "nama": "Filzah Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240226",
+    "nama": "Hedadia Esari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240075",
+    "nama": "Irel Retsha",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240077",
+    "nama": "Jihan Balqisia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240220",
+    "nama": "Maya Putri Ardila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240138",
+    "nama": "Nadia Faradisi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240161",
+    "nama": "Putri Mauliza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240181",
+    "nama": "Salwa Rizkina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240189",
+    "nama": "Siti Radhiyah Hasanah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240204",
+    "nama": "Taskiyatun Nufus",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240272",
+    "nama": "Ulfa Nurhayani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240207",
+    "nama": "Ulya Ramadhina Luddin",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240208",
+    "nama": "Vika Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240215",
+    "nama": "Zahra Sakinah Hasibuan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "250223",
+    "nama": "Ratu Khalisa Ufaira",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "250250",
+    "nama": "Zahwatun Nisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-5"
+  },
+  {
+    "id": "240015",
+    "nama": "Amira Rahmadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240223",
+    "nama": "Ayuning Sekar Suci",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240047",
+    "nama": "Cut Syifa Urrahmah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240240",
+    "nama": "Fadhilatul Fitri",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240059",
+    "nama": "Fatniya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240062",
+    "nama": "Fitriyatul Hasanah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240069",
+    "nama": "Haura Navisa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240070",
+    "nama": "Helsa Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240073",
+    "nama": "Ilmira Khalisa Al Faiza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240076",
+    "nama": "Izzatul Ainisrina",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240085",
+    "nama": "Khansa Humairah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240088",
+    "nama": "Maisura Maharani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240089",
+    "nama": "Marsya Qalbila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240090",
+    "nama": "Melisaputri Zhura",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240142",
+    "nama": "Naqqiya Azzuhra Adita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240149",
+    "nama": "Noor Fasha Aqila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240151",
+    "nama": "Nurfaizah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240158",
+    "nama": "Putri Alyshanda",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240159",
+    "nama": "Putri Azkia Raisya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240183",
+    "nama": "Salwatul Ufayrah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240185",
+    "nama": "Shafira Salsabila",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240191",
+    "nama": "Suci Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240213",
+    "nama": "Yumna Tsabita",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240216",
+    "nama": "Zaina Zakia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "250226",
+    "nama": "Chut Nafartiti",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "250256",
+    "nama": "Meutia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-6"
+  },
+  {
+    "id": "240001",
+    "nama": "Abyan Fazaki",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240003",
+    "nama": "Aditya Alkausar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240006",
+    "nama": "Al Fathir Ariza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240007",
+    "nama": "Al Haitami Akbar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240029",
+    "nama": "Asyraf Sabir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240033",
+    "nama": "Aulia Luthfi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240049",
+    "nama": "Demian Syekar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240224",
+    "nama": "Dzaki Ulya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240057",
+    "nama": "Farel Bariq Aljabir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240060",
+    "nama": "Ferdhiansyah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240064",
+    "nama": "Hafiez Nanggroe",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240071",
+    "nama": "Ifnan Afuza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240096",
+    "nama": "Muhammad Aqil Thariq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240098",
+    "nama": "Muhammad Ariful Azmy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240105",
+    "nama": "Muhammad Fahri Akbar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240117",
+    "nama": "Muhammad Harits",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240119",
+    "nama": "Muhammad Ihsan Maulana",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240121",
+    "nama": "Muhammad Khaidir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240122",
+    "nama": "Muhammad Khalid Mazza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240126",
+    "nama": "Muhammad Rafif Abqari",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240128",
+    "nama": "Muhammad Rasya Rezkya",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240231",
+    "nama": "Muhammad Rizky Aulia",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240133",
+    "nama": "Muhammad Vikki Fardian",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240144",
+    "nama": "Naufal Zaky Abdillah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240156",
+    "nama": "Ok Alif Faturrahman",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240262",
+    "nama": "Ok Hafiz Almer Sakhi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240167",
+    "nama": "Rayyan Al Hauzan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240169",
+    "nama": "Reyhan Aditya Anugerah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240175",
+    "nama": "Rozin Ukail Sakhi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240176",
+    "nama": "Rully Baihaqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240192",
+    "nama": "Sultan Daffa Miranza",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240203",
+    "nama": "Teuku Muyasir",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240214",
+    "nama": "Zaayid Khairi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "250251",
+    "nama": "Muhammad Kautsar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-7"
+  },
+  {
+    "id": "240221",
+    "nama": "Abdul Hafizh",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240002",
+    "nama": "Abyan Naufal Rifqi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240273",
+    "nama": "Ahmad Faiz",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240222",
+    "nama": "Ahmad Qowiyy",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240008",
+    "nama": "Alfad As Siddiq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240024",
+    "nama": "Aqsha Ilham Ibrahim Syah",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240026",
+    "nama": "Ariq Mozammil",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240027",
+    "nama": "Arkan Alzena Zulfian",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240052",
+    "nama": "Fais Rafiuddin",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240054",
+    "nama": "Faiz Jihady",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240065",
+    "nama": "Hafiz Maulana Al Farisyi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240078",
+    "nama": "Kaley Syach Iqbal",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240095",
+    "nama": "Muhammad Akil Faizal",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240097",
+    "nama": "Muhammad Arifa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240103",
+    "nama": "Muhammad Evan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240104",
+    "nama": "Muhammad Fadhil",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240106",
+    "nama": "Muhammad Fais Lubis",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240108",
+    "nama": "Muhammad Farel Pratama",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240109",
+    "nama": "Muhammad Farisi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240115",
+    "nama": "Muhammad Ghayzan Aqsabil",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240238",
+    "nama": "Muhammad Habibie",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240118",
+    "nama": "Muhammad Ichsan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240123",
+    "nama": "Muhammad Rafi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240130",
+    "nama": "Muhammad Reynaldi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240230",
+    "nama": "Muhammad Ridha Arjuna",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240132",
+    "nama": "Muhammad Rizky",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240135",
+    "nama": "Mulki Aqsa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240136",
+    "nama": "Mustaqim Akbar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240165",
+    "nama": "Rangga Arya Wibawa",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240235",
+    "nama": "Sayyid Abdu Arrazzaq",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240205",
+    "nama": "Ulil Abshar",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "240114",
+    "nama": "Muhammad Furqan",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "250248",
+    "nama": "Muhammad Ramzi Ramadhani",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
+  },
+  {
+    "id": "250249",
+    "nama": "Muhammad Nawawi",
+    "identitas": "Kartu Tanda Siswa",
+    "kategori": "XII-8"
   }
 ]
