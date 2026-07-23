@@ -25,7 +25,7 @@
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.1);
       width: 100%;
-      max-width: 480px;
+      max-width: 500px;
     }
     h2 {
       text-align: center;
@@ -36,13 +36,37 @@
       text-align: center;
       color: #666;
       font-size: 14px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
+
+    /* Tab Switcher */
+    .tab-container {
+      display: flex;
+      background-color: #e8f0fe;
+      border-radius: 8px;
+      padding: 4px;
+      margin-bottom: 20px;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 10px;
+      border: none;
+      background: transparent;
+      color: #1a73e8;
+      font-weight: 600;
+      font-size: 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+    .tab-btn.active {
+      background-color: #1a73e8;
+      color: #ffffff;
+      box-shadow: 0 2px 6px rgba(26,115,232,0.3);
+    }
+
     .form-group {
       margin-bottom: 16px;
-    }
-    #groupTujuanLainnya {
-      display: none;
     }
     label {
       display: block;
@@ -51,7 +75,7 @@
       color: #333;
       font-size: 14px;
     }
-    input, select, textarea {
+    input, select {
       width: 100%;
       padding: 10px 12px;
       border: 1px solid #ccc;
@@ -59,10 +83,32 @@
       font-size: 14px;
       transition: border-color 0.2s;
     }
-    input:focus, select:focus, textarea:focus {
+    input:focus, select:focus {
       outline: none;
       border-color: #1a73e8;
     }
+    input[readonly] {
+      background-color: #f8f9fa;
+      color: #495057;
+      cursor: not-allowed;
+      border-color: #e9ecef;
+    }
+
+    /* Styling Sisi Anggota */
+    #scanBox {
+      background-color: #f8fbff;
+      border: 2px dashed #a0c3ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 16px;
+    }
+    #memberDetails {
+      display: none;
+    }
+    #groupTujuanLainnya {
+      display: none;
+    }
+
     button {
       width: 100%;
       padding: 12px;
@@ -109,28 +155,64 @@
     <h2>📚 Buku Tamu Perpustakaan</h2>
     <p class="subtitle">Silakan isi formulir kehadiran pengunjung</p>
 
+    <!-- Navigasi Tab (Anggota vs Non-Anggota) -->
+    <div class="tab-container">
+      <button class="tab-btn active" id="tabAnggota" type="button" onclick="switchSide('anggota')">💳 Anggota</button>
+      <button class="tab-btn" id="tabNonAnggota" type="button" onclick="switchSide('non-anggota')">📝 Non-Anggota</button>
+    </div>
+
     <form id="guestbookForm">
-      <div class="form-group">
-        <label for="nama">Nama Lengkap</label>
-        <input type="text" id="nama" required placeholder="Contoh: Budi Santoso">
+
+      <!-- SISI ANGGOTA -->
+      <div id="sideAnggota">
+        <div id="scanBox">
+          <div class="form-group" style="margin-bottom:0;">
+            <label for="memberId">Scan / Ketik ID Anggota</label>
+            <input type="text" id="memberId" placeholder="Arahkan barcode scanner / ketik ID di sini..." autofocus>
+          </div>
+        </div>
+
+        <div id="memberDetails">
+          <div class="form-group">
+            <label for="namaAnggota">Nama Lengkap</label>
+            <input type="text" id="namaAnggota" readonly>
+          </div>
+          <div class="form-group">
+            <label for="identitasAnggota">NIM / NIK / Kelas</label>
+            <input type="text" id="identitasAnggota" readonly>
+          </div>
+          <div class="form-group">
+            <label for="kategoriAnggota">Kategori Pengunjung</label>
+            <input type="text" id="kategoriAnggota" readonly>
+          </div>
+        </div>
       </div>
 
-      <div class="form-group">
-        <label for="identitas">NIM / NIK / Kelas</label>
-        <input type="text" id="identitas" required placeholder="Contoh: 21010123 / XII IPA 1">
+      <!-- SISI NON-ANGGOTA -->
+      <div id="sideNonAnggota" style="display: none;">
+        <div class="form-group">
+          <label for="namaNon">Nama Lengkap</label>
+          <input type="text" id="namaNon" placeholder="Contoh: Budi Santoso">
+        </div>
+
+        <div class="form-group">
+          <label for="identitasNon">NIM / NIK / Kelas / Instansi</label>
+          <input type="text" id="identitasNon" placeholder="Contoh: 21010123 / XII IPA 1">
+        </div>
+
+        <div class="form-group">
+          <label for="kategoriNon">Kategori Pengunjung</label>
+          <select id="kategoriNon">
+            <option value="">-- Pilih Kategori --</option>
+            <option value="Siswa / Mahasiswa">Siswa / Mahasiswa</option>
+            <option value="Guru / Dosen">Guru / Dosen</option>
+            <option value="Staf / Karyawan">Staf / Karyawan</option>
+            <option value="Masyarakat Umum">Masyarakat Umum</option>
+          </select>
+        </div>
       </div>
 
-      <div class="form-group">
-        <label for="kategori">Kategori Pengunjung</label>
-        <select id="kategori" required>
-          <option value="">-- Pilih Kategori --</option>
-          <option value="Siswa / Mahasiswa">Siswa / Mahasiswa</option>
-          <option value="Guru / Dosen">Guru / Dosen</option>
-          <option value="Staf / Karyawan">Staf / Karyawan</option>
-          <option value="Masyarakat Umum">Masyarakat Umum</option>
-        </select>
-      </div>
-
+      <!-- TUJUAN KUNJUNGAN -->
       <div class="form-group">
         <label for="tujuan">Tujuan Kunjungan</label>
         <select id="tujuan" required>
@@ -157,13 +239,81 @@
   <script>
     const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbysEn7bLMNEtpYEnn-cm7CSwmJ8dDddfBfUREAov5C-wo6z2S6NFhojdlUA3GiVGCAU/exec";
 
+    let currentSide = 'anggota';
+    let databaseAnggota = [];
+
     const form = document.getElementById('guestbookForm');
     const submitBtn = document.getElementById('submitBtn');
     const alertMsg = document.getElementById('alertMsg');
     const selectTujuan = document.getElementById('tujuan');
     const groupTujuanLainnya = document.getElementById('groupTujuanLainnya');
     const inputTujuanLainnya = document.getElementById('tujuanLainnya');
+    const inputMemberId = document.getElementById('memberId');
 
+    // 1. Ambil data JSON anggota saat aplikasi dimuat
+    fetch('data_anggota.json')
+      .then(response => response.json())
+      .then(data => {
+        databaseAnggota = data;
+      })
+      .catch(err => {
+        console.error("Gagal membaca file data_anggota.json:", err);
+      });
+
+    // 2. Fungsi ganti tab (Anggota / Non-Anggota)
+    function switchSide(side) {
+      currentSide = side;
+      const tabAnggota = document.getElementById('tabAnggota');
+      const tabNonAnggota = document.getElementById('tabNonAnggota');
+      const sideAnggota = document.getElementById('sideAnggota');
+      const sideNonAnggota = document.getElementById('sideNonAnggota');
+
+      if (side === 'anggota') {
+        tabAnggota.classList.add('active');
+        tabNonAnggota.classList.remove('active');
+        sideAnggota.style.display = 'block';
+        sideNonAnggota.style.display = 'none';
+
+        inputMemberId.required = true;
+        document.getElementById('namaNon').required = false;
+        document.getElementById('identitasNon').required = false;
+        document.getElementById('kategoriNon').required = false;
+
+        inputMemberId.focus();
+      } else {
+        tabNonAnggota.classList.add('active');
+        tabAnggota.classList.remove('active');
+        sideAnggota.style.display = 'none';
+        sideNonAnggota.style.display = 'block';
+
+        inputMemberId.required = false;
+        document.getElementById('namaNon').required = true;
+        document.getElementById('identitasNon').required = true;
+        document.getElementById('kategoriNon').required = true;
+      }
+    }
+
+    // 3. Pencarian otomatis berdasarkan ID Anggota
+    inputMemberId.addEventListener('input', function() {
+      const queryId = this.value.trim();
+      const member = databaseAnggota.find(m => m.id.toLowerCase() === queryId.toLowerCase());
+      const detailsBox = document.getElementById('memberDetails');
+
+      if (member) {
+        document.getElementById('namaAnggota').value = member.nama;
+        document.getElementById('identitasAnggota').value = member.identitas;
+        document.getElementById('kategoriAnggota').value = member.kategori;
+        detailsBox.style.display = 'block';
+        alertMsg.style.display = 'none';
+      } else {
+        document.getElementById('namaAnggota').value = '';
+        document.getElementById('identitasAnggota').value = '';
+        document.getElementById('kategoriAnggota').value = '';
+        detailsBox.style.display = 'none';
+      }
+    });
+
+    // 4. Reset input tujuan tambahan
     function resetTujuanLainnya() {
       groupTujuanLainnya.style.display = 'none';
       inputTujuanLainnya.required = false;
@@ -179,14 +329,27 @@
       }
     });
 
+    // 5. Submit Form
     form.addEventListener('submit', function(e) {
       e.preventDefault();
 
-      if (SCRIPT_URL.includes('GANTI_DENGAN_URL_WEB_APP_ANDA')) {
-        alertMsg.className = "alert error";
-        alertMsg.innerText = "Silakan isi SCRIPT_URL terlebih dahulu.";
-        alertMsg.style.display = "block";
-        return;
+      let namaVal, identitasVal, kategoriVal;
+
+      if (currentSide === 'anggota') {
+        namaVal = document.getElementById('namaAnggota').value.trim();
+        identitasVal = document.getElementById('identitasAnggota').value.trim();
+        kategoriVal = document.getElementById('kategoriAnggota').value;
+
+        if (!namaVal) {
+          alertMsg.className = "alert error";
+          alertMsg.innerText = "ID Anggota tidak ditemukan. Harap periksa kembali ID Anda.";
+          alertMsg.style.display = "block";
+          return;
+        }
+      } else {
+        namaVal = document.getElementById('namaNon').value.trim();
+        identitasVal = document.getElementById('identitasNon').value.trim();
+        kategoriVal = document.getElementById('kategoriNon').value;
       }
 
       const finalTujuan = selectTujuan.value === 'Lainnya'
@@ -205,9 +368,9 @@
       alertMsg.style.display = "none";
 
       const payload = {
-        nama: document.getElementById('nama').value.trim(),
-        identitas: document.getElementById('identitas').value.trim(),
-        kategori: document.getElementById('kategori').value,
+        nama: namaVal,
+        identitas: identitasVal,
+        kategori: kategoriVal,
         tujuan: finalTujuan
       };
 
@@ -225,7 +388,9 @@
         alertMsg.style.display = "block";
 
         form.reset();
+        document.getElementById('memberDetails').style.display = 'none';
         resetTujuanLainnya();
+        switchSide(currentSide);
       })
       .catch(error => {
         alertMsg.className = "alert error";
@@ -238,6 +403,9 @@
         submitBtn.innerText = "Kirim Kehadiran";
       });
     });
+
+    // Jalankan fungsi awal
+    switchSide('anggota');
   </script>
 
 </body>

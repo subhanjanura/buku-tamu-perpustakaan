@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1001",
+    "nama": "Ahmad Rizky",
+    "identitas": "XII IPA 1",
+    "kategori": "Siswa / Mahasiswa"
+  },
+  {
+    "id": "1002",
+    "nama": "Siti Aminah, S.Pd.",
+    "identitas": "NIP. 198503212010012001",
+    "kategori": "Guru / Dosen"
+  },
+  {
+    "id": "1003",
+    "nama": "Budi Santoso",
+    "identitas": "21010123",
+    "kategori": "Siswa / Mahasiswa"
+  }
+]
