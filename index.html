@@ -250,7 +250,46 @@
     const inputTujuanLainnya = document.getElementById('tujuanLainnya');
     const inputMemberId = document.getElementById('memberId');
 
-    // 1. Ambil data JSON anggota saat aplikasi dimuat
+    // Pre-load voices untuk beberapa browser (seperti Google Chrome)
+    if ('speechSynthesis' in window) {
+      window.speechSynthesis.onvoiceschanged = () => {
+        window.speechSynthesis.getVoices();
+      };
+    }
+
+    // ================= FUNGSI SUARA PEREMPUAN (Text-to-Speech) =================
+    function speakWelcome(nama) {
+      if ('speechSynthesis' in window) {
+        window.speechSynthesis.cancel(); // Hentikan suara sebelumnya jika masih ada
+
+        const teks = `Terima kasih ${nama}, selamat datang di perpustakaan!`;
+        const utterance = new SpeechSynthesisUtterance(teks);
+        
+        utterance.lang = 'id-ID';
+        utterance.rate = 0.9;  // Kecepatan bicaranya
+        utterance.pitch = 1.2; // Menaikkan nada suara agar lebih mirip suara wanita/feminin
+
+        // Cari daftar suara yang tersedia di browser/perangkat
+        const voices = window.speechSynthesis.getVoices();
+
+        // Cari suara bahasa Indonesia yang memiliki keyword wanita/female atau nama suara populer (seperti Gadis, Google Indonesia, Google Bahasa Indonesia)
+        const femaleVoice = voices.find(v => 
+          (v.lang.includes('id') || v.lang.includes('ID')) && 
+          (v.name.toLowerCase().includes('female') || 
+           v.name.toLowerCase().includes('gadis') || 
+           v.name.toLowerCase().includes('indonesia') || 
+           v.name.toLowerCase().includes('google'))
+        ) || voices.find(v => v.lang.includes('id') || v.lang.includes('ID'));
+
+        if (femaleVoice) {
+          utterance.voice = femaleVoice;
+        }
+
+        window.speechSynthesis.speak(utterance);
+      }
+    }
+
+    // 1. Ambil data JSON anggota
     fetch('data_anggota.json')
       .then(response => response.json())
       .then(data => {
@@ -260,7 +299,7 @@
         console.error("Gagal membaca file data_anggota.json:", err);
       });
 
-    // 2. Fungsi ganti tab (Anggota / Non-Anggota)
+    // 2. Fungsi ganti tab
     function switchSide(side) {
       currentSide = side;
       const tabAnggota = document.getElementById('tabAnggota');
@@ -386,6 +425,9 @@
         alertMsg.className = "alert success";
         alertMsg.innerText = "Terima kasih! Kehadiran Anda berhasil dicatat.";
         alertMsg.style.display = "block";
+
+        // BUNYIKAN SUARA SELAMAT DATANG PEREMPUAN
+        speakWelcome(namaVal);
 
         form.reset();
         document.getElementById('memberDetails').style.display = 'none';
